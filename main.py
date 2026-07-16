@@ -6,7 +6,7 @@ from telegram import Update
 from telegram.ext import ApplicationBuilder, CommandHandler, ContextTypes, MessageHandler, filters
 
 # Read configuration from environment for safer hosting on other servers
-TOKEN: Final = os.getenv('TELEGRAM_TOKEN', '8774973767:AAESEoYMQquR77_wk2NLTPjf0K0f73hDbeo')
+TOKEN: Final = os.getenv('TELEGRAM_TOKEN',)
 BOT_USERNAME: Final = '@bunmenghengbot'
 # គីមីថ្នាក់ទី10 ជំពូកទី1-មេរៀនទី1-ទ្រឹស្តីអាតូម
 VIDEO_LINK1: Final = 'https://youtu.be/sdzx7MwsvUQ?si=tp54w-h8RssyUWcZ'
